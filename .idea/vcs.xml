@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/Core-Annotations" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/DI-Exercise" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/IoC-Exercise" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/Notification-Center" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/Qualifier-Exercise" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/Request-Scope-Exercise" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice_oop_week8/Scope-Exercise" vcs="Git" />
+  </component>
+</project>
